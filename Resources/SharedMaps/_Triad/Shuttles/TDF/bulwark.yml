@@ -4,8 +4,8 @@ meta:
   engineVersion: 289.0.8
   forkId: ""
   forkVersion: ""
-  time: 12/19/2026 13:03:37
-  entityCount: 1207
+  time: 12/19/2026 13:36:42
+  entityCount: 1208
 maps: []
 grids:
 - 1
@@ -59,6 +59,8 @@ entities:
     components:
     - type: MetaData
       name: Bulwark
+    - type: Transform
+      parent: invalid
     - type: MapGrid
       chunks:
         0,0:
@@ -105,10 +107,10 @@ entities:
     - type: OccluderTree
     - type: SpreaderGrid
       spreadQueues:
-        Puddle: []
         MetalFoam: []
-        Kudzu: []
+        Puddle: []
         Smoke: []
+        Kudzu: []
     - type: Shuttle
       dampingModifier: 0.25
     - type: GridPathfinding
@@ -1028,6 +1030,11 @@ entities:
       pos: 4.5,-16.5
 - proto: AtmosFixBlockerMarker
   entities:
+  - uid: 78
+    components:
+    - type: Transform
+      parent: 1
+      pos: 3.5,18.5
   - uid: 1791
     components:
     - type: Transform
@@ -3793,6 +3800,9 @@ entities:
     - type: Transform
       parent: 1
       pos: 2.5,-9.5
+    - type: GasMixer
+      inletTwoConcentration: 0.20999998
+      inletOneConcentration: 0.79
     - type: AtmosPipeColor
       color: '#0055CCFF'
 - proto: GasPassiveGateAlt1

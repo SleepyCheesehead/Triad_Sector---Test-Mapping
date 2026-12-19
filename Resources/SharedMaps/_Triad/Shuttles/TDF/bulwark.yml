@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Grid
-  engineVersion: 289.0.2
+  engineVersion: 289.0.8
   forkId: ""
   forkVersion: ""
-  time: 12/19/2026 04:01:38
-  entityCount: 1203
+  time: 12/19/2026 13:03:37
+  entityCount: 1207
 maps: []
 grids:
 - 1
@@ -106,8 +106,8 @@ entities:
     - type: SpreaderGrid
       spreadQueues:
         Puddle: []
-        Kudzu: []
         MetalFoam: []
+        Kudzu: []
         Smoke: []
     - type: Shuttle
       dampingModifier: 0.25
@@ -144,28 +144,15 @@ entities:
             69: -1,2
             70: 4,5
         - node:
-            id: ShiptestOverlayTrimlineEast
-            color: '#695731FF'
+            id: BrickBoxOverlay
+            color: '#FFD580FF'
           decals:
-            22: 7,-6
-            24: 7,-7
-            25: 7,-8
+            82: 4,-10
         - node:
             id: ShiptestOverlayTrimlineEast
             color: '#FFD580FF'
           decals:
             75: 4,-13
-        - node:
-            id: ShiptestOverlayTrimlineNorth
-            color: '#695731FF'
-          decals:
-            34: 2,-4
-        - node:
-            id: ShiptestOverlayTrimlineNorthEast
-            color: '#695731FF'
-          decals:
-            21: 7,-5
-            31: 3,-4
         - node:
             id: ShiptestOverlayTrimlineNorthEast
             color: '#B39456FF'
@@ -179,12 +166,6 @@ entities:
             45: 7,1
         - node:
             id: ShiptestOverlayTrimlineNorthWest
-            color: '#695731FF'
-          decals:
-            20: 6,-5
-            32: 1,-4
-        - node:
-            id: ShiptestOverlayTrimlineNorthWest
             color: '#B39456FF'
           decals:
             38: 5,1
@@ -196,11 +177,6 @@ entities:
             37: 6,1
         - node:
             id: ShiptestOverlayTrimlineSouth
-            color: '#695731FF'
-          decals:
-            33: 2,-5
-        - node:
-            id: ShiptestOverlayTrimlineSouth
             color: '#B39456FF'
           decals:
             42: 7,0
@@ -209,11 +185,6 @@ entities:
             color: '#FFD580FF'
           decals:
             79: 3,-12
-        - node:
-            id: ShiptestOverlayTrimlineSouthEast
-            color: '#695731FF'
-          decals:
-            30: 3,-5
         - node:
             id: ShiptestOverlayTrimlineSouthEast
             color: '#B39456FF'
@@ -230,26 +201,10 @@ entities:
           decals:
             73: 4,-12
         - node:
-            id: ShiptestOverlayTrimlineSouthEnd
-            color: '#695731FF'
-          decals:
-            26: 7,-9
-        - node:
-            id: ShiptestOverlayTrimlineSouthWest
-            color: '#695731FF'
-          decals:
-            19: 6,-7
-            29: 1,-5
-        - node:
             id: ShiptestOverlayTrimlineSouthWest
             color: '#B39456FF'
           decals:
             39: 5,0
-        - node:
-            id: ShiptestOverlayTrimlineSouthWestCorner
-            color: '#695731FF'
-          decals:
-            23: 7,-7
         - node:
             id: ShiptestOverlayTrimlineSouthWestCorner
             color: '#B39456FF'
@@ -260,12 +215,6 @@ entities:
             color: '#FFD580FF'
           decals:
             72: 4,-12
-        - node:
-            id: ShiptestOverlayTrimlineWest
-            color: '#695731FF'
-          decals:
-            27: 7,-8
-            28: 6,-6
         - node:
             id: ShiptestOverlayTrimlineWest
             color: '#FFD580FF'
@@ -315,6 +264,31 @@ entities:
           decals:
             10: 3,-10
         - node:
+            id: TrimlineEast
+            color: '#FFD580FF'
+          decals:
+            90: 3,-10
+        - node:
+            id: TrimlineNorth
+            color: '#FFD580FF'
+          decals:
+            88: 4,-11
+        - node:
+            id: TrimlineNorthEastCorner
+            color: '#FFD580FF'
+          decals:
+            84: 3,-11
+        - node:
+            id: TrimlineNorthWestCorner
+            color: '#FFD580FF'
+          decals:
+            85: 5,-11
+        - node:
+            id: TrimlineSouth
+            color: '#FFD580FF'
+          decals:
+            89: 4,-9
+        - node:
             id: TrimlineSouthEast
             color: '#FFD580FF'
           decals:
@@ -325,6 +299,17 @@ entities:
           decals:
             49: 9,-3
             50: 10,-2
+            83: 3,-9
+        - node:
+            id: TrimlineSouthWestCorner
+            color: '#FFD580FF'
+          decals:
+            86: 5,-9
+        - node:
+            id: TrimlineWest
+            color: '#FFD580FF'
+          decals:
+            87: 5,-10
         - node:
             id: WarnBox
             color: '#FFFFFFFF'
@@ -341,11 +326,68 @@ entities:
           decals:
             18: 1,-11
         - node:
+            id: WarnCornerGreyscaleNE
+            color: '#FFD580FF'
+          decals:
+            96: 3,-4
+            103: 7,-5
+        - node:
+            id: WarnCornerGreyscaleNW
+            color: '#FFD580FF'
+          decals:
+            94: 1,-4
+            102: 6,-5
+        - node:
+            id: WarnCornerGreyscaleSE
+            color: '#FFD580FF'
+          decals:
+            95: 3,-5
+        - node:
+            id: WarnCornerSmallGreyscaleNW
+            color: '#FFD580FF'
+          decals:
+            98: 6,-7
+        - node:
+            id: WarnCornerSmallGreyscaleSE
+            color: '#FFD580FF'
+          decals:
+            100: 2,-5
+        - node:
+            id: WarnCornerSmallGreyscaleSW
+            color: '#FFD580FF'
+          decals:
+            109: 7,-7
+        - node:
+            id: WarnEndGreyscaleS
+            color: '#FFD580FF'
+          decals:
+            108: 7,-9
+        - node:
+            id: WarnLineGreyscaleE
+            color: '#FFD580FF'
+          decals:
+            104: 7,-6
+            105: 7,-7
+            106: 7,-8
+        - node:
             id: WarnLineGreyscaleN
             color: '#FFD580FF'
           decals:
             77: 4,-12
             78: 3,-12
+            97: 2,-4
+        - node:
+            id: WarnLineGreyscaleS
+            color: '#FFD580FF'
+          decals:
+            110: 6,-7
+        - node:
+            id: WarnLineGreyscaleW
+            color: '#FFD580FF'
+          decals:
+            99: 1,-5
+            101: 6,-6
+            107: 7,-8
     - type: GridAtmosphere
       version: 2
       data:
@@ -1888,6 +1930,13 @@ entities:
     - type: Transform
       parent: 1
       pos: -4.5,-2.5
+- proto: BannerTdf
+  entities:
+  - uid: 77
+    components:
+    - type: Transform
+      parent: 1
+      pos: 5.5,-8.5
 - proto: Bed
   entities:
   - uid: 1166
@@ -3304,6 +3353,13 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 13.5,-2.5
+- proto: CMSemioticAmmunition
+  entities:
+  - uid: 74
+    components:
+    - type: Transform
+      parent: 1
+      pos: 6.5,-7.5
 - proto: CMSemioticExhaust
   entities:
   - uid: 46
@@ -3354,6 +3410,13 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 2.5,2.5
+- proto: CMSemioticStorage
+  entities:
+  - uid: 73
+    components:
+    - type: Transform
+      parent: 1
+      pos: -1.5,-4.5
 - proto: ComputerAdvancedRadar
   entities:
   - uid: 1056
@@ -5592,12 +5655,34 @@ entities:
       parent: 1
       rot: 1.5707963267948966 rad
       pos: -1.5,6.5
+    - type: DeviceLinkSource
+      linkedPorts:
+        942:
+        - - Pressed
+          - Toggle
   - uid: 1673
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 8.5,6.5
+    - type: DeviceLinkSource
+      linkedPorts:
+        943:
+        - - Pressed
+          - Toggle
+- proto: SignNfsd
+  entities:
+  - uid: 75
+    components:
+    - type: Transform
+      parent: 1
+      pos: 1.5,-14.5
+  - uid: 76
+    components:
+    - type: Transform
+      parent: 1
+      pos: 5.5,-14.5
 - proto: SignRadiationMed
   entities:
   - uid: 43
@@ -7551,29 +7636,51 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 10.5,-3.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        54:
+        - - DoorStatus
+          - DoorBolt
   - uid: 54
     components:
     - type: Transform
       parent: 1
       pos: 10.5,-3.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        13:
+        - - DoorStatus
+          - DoorBolt
   - uid: 56
     components:
     - type: Transform
       parent: 1
       rot: 1.5707963267948966 rad
       pos: 11.5,-2.5
-  - uid: 1067
-    components:
-    - type: Transform
-      parent: 1
-      rot: 1.5707963267948966 rad
-      pos: 8.5,-2.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        1068:
+        - - DoorStatus
+          - DoorBolt
   - uid: 1068
     components:
     - type: Transform
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 11.5,-2.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        56:
+        - - DoorStatus
+          - DoorBolt
   - uid: 1319
     components:
     - type: Transform

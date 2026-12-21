@@ -58,9 +58,7 @@ entities:
   - uid: 1
     components:
     - type: MetaData
-      name: Bulwark
-    - type: Transform
-      parent: invalid
+      name: Stalwart
     - type: MapGrid
       chunks:
         0,0:

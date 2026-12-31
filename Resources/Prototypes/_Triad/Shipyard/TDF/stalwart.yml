@@ -8,6 +8,7 @@
   description: Unleashed when the need of destruction is required, Stalwart is the only known class vessel within TDF that house TPC Scylla taken from Solarian ships during war. Due to high maintenance and few in number, the vessel only called by highest authority on district under TDF watch and each district only have limited amount of this vessels.
   price: 270000
   category: Cruiser
+  limit: 1
   group: Security
   access: Security
   shuttlePath: /SharedMaps/_Triad/Shuttles/TDF/stalwart.yml
